@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3]
+[gd_scene format=3 uid="uid://dnlx1m5orcjr3"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_body"]
 radius = 0.38
@@ -44,50 +44,51 @@ emission_energy_multiplier = 2.4
 [sub_resource type="BoxMesh" id="BoxMesh_lantern"]
 size = Vector3(0.16, 0.22, 0.16)
 
-[node name="Player" type="CharacterBody3D"]
+[node name="Player" type="CharacterBody3D" unique_id=1057075870]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=908554358]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.86, 0)
 shape = SubResource("CapsuleShape3D_body")
 
-[node name="Visuals" type="Node3D" parent="."]
+[node name="Visuals" type="Node3D" parent="." unique_id=1331526173]
 
-[node name="Cloak" type="MeshInstance3D" parent="Visuals"]
+[node name="Cloak" type="MeshInstance3D" parent="Visuals" unique_id=1436209045]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 0)
 material_override = SubResource("StandardMaterial3D_cloak")
 mesh = SubResource("CylinderMesh_cloak")
 
-[node name="Scarf" type="MeshInstance3D" parent="Visuals"]
+[node name="Scarf" type="MeshInstance3D" parent="Visuals" unique_id=493083941]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.18, 0.08)
 material_override = SubResource("StandardMaterial3D_scarf")
 mesh = SubResource("BoxMesh_scarf")
 
-[node name="Head" type="MeshInstance3D" parent="Visuals"]
+[node name="Head" type="MeshInstance3D" parent="Visuals" unique_id=944515288]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.46, 0)
 material_override = SubResource("StandardMaterial3D_skin")
 mesh = SubResource("SphereMesh_head")
 
-[node name="Backpack" type="MeshInstance3D" parent="Visuals"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.86, 0.28)
+[node name="Backpack" type="MeshInstance3D" parent="Visuals" unique_id=1612157767]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.31406677, -0.27726448, 1.159532)
 material_override = SubResource("StandardMaterial3D_pack")
 mesh = SubResource("BoxMesh_pack")
 
-[node name="Lantern" type="MeshInstance3D" parent="Visuals"]
+[node name="Lantern" type="MeshInstance3D" parent="Visuals" unique_id=812156735]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.44, 0.96, -0.24)
 material_override = SubResource("StandardMaterial3D_lantern")
 mesh = SubResource("BoxMesh_lantern")
 
-[node name="LanternLight" type="OmniLight3D" parent="Visuals/Lantern"]
+[node name="LanternLight" type="OmniLight3D" parent="Visuals/Lantern" unique_id=1523380590]
+transform = Transform3D(0.98869586, -0.124438584, 0.08363956, 0.14855582, 0.73752767, -0.65877455, 0.02029049, 0.66375285, 0.7476766, 0, 0, -1.4275123)
 light_color = Color(1, 0.72, 0.35, 1)
 light_energy = 1.6
 omni_range = 7.5
 
-[node name="CameraPivot" type="Node3D" parent="."]
+[node name="CameraPivot" type="Node3D" parent="." unique_id=258905305]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.52, 0)
 
-[node name="SpringArm3D" type="SpringArm3D" parent="CameraPivot"]
+[node name="SpringArm3D" type="SpringArm3D" parent="CameraPivot" unique_id=1118098119]
 spring_length = 4.6
 
-[node name="Camera3D" type="Camera3D" parent="CameraPivot/SpringArm3D"]
+[node name="Camera3D" type="Camera3D" parent="CameraPivot/SpringArm3D" unique_id=183186886]
 current = true
 fov = 72.0

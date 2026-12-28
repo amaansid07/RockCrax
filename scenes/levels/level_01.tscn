@@ -120,7 +120,7 @@ size = Vector3(3, 18, 66)
 material = SubResource("ShaderMaterial_stone")
 
 [node name="CavernWallEast" type="CSGBox3D" parent="CavernGeometry" unique_id=475562766]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 1.8373642, -24.898853)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 12.224131, -16.01018)
 use_collision = true
 size = Vector3(3, 18, 66)
 material = SubResource("ShaderMaterial_stone")

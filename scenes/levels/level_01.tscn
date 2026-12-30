@@ -60,7 +60,7 @@ shadow_enabled = true
 [node name="CavernGeometry" type="Node3D" parent="." unique_id=361209692]
 
 [node name="StartPlatform" type="CSGBox3D" parent="CavernGeometry" unique_id=501296679]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+transform = Transform3D(0.8803715, -0.034896813, -0.47299922, 0, -0.9972895, 0.07357776, -0.47428477, -0.064775765, -0.87798524, 5.3417616, -0.42395306, 6.8265924)
 use_collision = true
 size = Vector3(14, 1, 14)
 material = SubResource("ShaderMaterial_mossy")

@@ -1,7 +1,7 @@
-[gd_scene load_steps=12 format=3]
+[gd_scene format=3 uid="uid://dn4w66jvs8bwx"]
 
-[ext_resource type="Shader" path="res://shaders/cavern_rock.gdshader" id="1_rock"]
-[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="2_player"]
+[ext_resource type="Shader" uid="uid://o3f6ck6xa3os" path="res://shaders/cavern_rock.gdshader" id="1_rock"]
+[ext_resource type="PackedScene" uid="uid://dnlx1m5orcjr3" path="res://scenes/player.tscn" id="2_player"]
 [ext_resource type="PackedScene" path="res://scenes/prefabs/crystal.tscn" id="3_crystal"]
 [ext_resource type="PackedScene" path="res://scenes/prefabs/checkpoint.tscn" id="4_cp"]
 [ext_resource type="PackedScene" path="res://scenes/prefabs/level_exit.tscn" id="5_exit"]
@@ -35,74 +35,76 @@ shader = ExtResource("1_rock")
 shader_parameter/base_color = Color(0.22, 0.22, 0.28, 1)
 shader_parameter/moss_color = Color(0.24, 0.32, 0.45, 1)
 shader_parameter/moss_amount = 0.22
+shader_parameter/grain_scale = 2.5
+shader_parameter/rim_strength = 0.3
 
-[node name="Level03_EchoShaft" type="Node3D"]
+[node name="Level03_EchoShaft" type="Node3D" unique_id=1453954821]
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=413708711]
 environment = SubResource("Environment_3")
 
-[node name="SunLight" type="DirectionalLight3D" parent="."]
+[node name="SunLight" type="DirectionalLight3D" parent="." unique_id=607147569]
 transform = Transform3D(0.866, -0.353, 0.353, 0, 0.707, 0.707, -0.5, -0.612, 0.612, 0, 26, 0)
 light_energy = 1.1
 shadow_enabled = true
 
-[node name="CavernGeometry" type="Node3D" parent="."]
+[node name="CavernGeometry" type="Node3D" parent="." unique_id=1749045063]
 
-[node name="ShaftFloor" type="CSGBox3D" parent="CavernGeometry"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+[node name="ShaftFloor" type="CSGBox3D" parent="CavernGeometry" unique_id=1737212876]
+transform = Transform3D(-0.99380416, -0.08189949, -0.07513797, 0.11114513, -0.7323042, -0.67184615, 0, -0.67603475, 0.73686975, 9.423567, 0.98796046, -6.0743866)
 use_collision = true
 size = Vector3(16, 1, 16)
 material = SubResource("ShaderMaterial_slate")
 
-[node name="LedgeEast" type="CSGBox3D" parent="CavernGeometry"]
+[node name="LedgeEast" type="CSGBox3D" parent="CavernGeometry" unique_id=1558837718]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 2.2, -6)
 use_collision = true
 size = Vector3(6, 1, 6)
 material = SubResource("ShaderMaterial_slate")
 
-[node name="LedgeNorth" type="CSGBox3D" parent="CavernGeometry"]
+[node name="LedgeNorth" type="CSGBox3D" parent="CavernGeometry" unique_id=952816719]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.6, -12)
 use_collision = true
 size = Vector3(8, 1, 6)
 material = SubResource("ShaderMaterial_slate")
 
-[node name="LedgeWest" type="CSGBox3D" parent="CavernGeometry"]
+[node name="LedgeWest" type="CSGBox3D" parent="CavernGeometry" unique_id=534944469]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 7.2, -4)
 use_collision = true
 size = Vector3(6, 1, 7)
 material = SubResource("ShaderMaterial_slate")
 
-[node name="SummitPlatform" type="CSGBox3D" parent="CavernGeometry"]
+[node name="SummitPlatform" type="CSGBox3D" parent="CavernGeometry" unique_id=1322227125]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 13.5, -18)
 use_collision = true
 size = Vector3(14, 1.4, 14)
 material = SubResource("ShaderMaterial_slate")
 
-[node name="ShaftLift" parent="." instance=ExtResource("6_plat")]
+[node name="ShaftLift" parent="." unique_id=1104187171 instance=ExtResource("6_plat")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 7.4, -13)
 
-[node name="LiftSwitch" parent="." instance=ExtResource("7_plate")]
+[node name="LiftSwitch" parent="." unique_id=2049288227 instance=ExtResource("7_plate")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 7.7, -4)
 
-[node name="Crystals" type="Node3D" parent="."]
+[node name="Crystals" type="Node3D" parent="." unique_id=1562774244]
 
-[node name="Crystal1" parent="Crystals" instance=ExtResource("3_crystal")]
+[node name="Crystal1" parent="Crystals" unique_id=1785131998 instance=ExtResource("3_crystal")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 3.6, -6)
 
-[node name="Crystal2" parent="Crystals" instance=ExtResource("3_crystal")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.0, -12)
+[node name="Crystal2" parent="Crystals" unique_id=923230280 instance=ExtResource("3_crystal")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, -12)
 
-[node name="Crystal3" parent="Crystals" instance=ExtResource("3_crystal")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 9.0, -2)
+[node name="Crystal3" parent="Crystals" unique_id=1428265565 instance=ExtResource("3_crystal")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 9, -2)
 
-[node name="Crystal4" parent="Crystals" instance=ExtResource("3_crystal")]
+[node name="Crystal4" parent="Crystals" unique_id=1246903233 instance=ExtResource("3_crystal")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 15.1, -16)
 
-[node name="Checkpoint1" parent="." instance=ExtResource("4_cp")]
+[node name="Checkpoint1" parent="." unique_id=1906163039 instance=ExtResource("4_cp")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.1, -12)
 
-[node name="LevelExit" parent="." instance=ExtResource("5_exit")]
+[node name="LevelExit" parent="." unique_id=1098221578 instance=ExtResource("5_exit")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 14.2, -23)
 
-[node name="Player" parent="." instance=ExtResource("2_player")]
+[node name="Player" parent="." unique_id=1481979981 instance=ExtResource("2_player")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 4)
